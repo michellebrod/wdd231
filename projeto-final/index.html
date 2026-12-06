@@ -1,1 +1,124 @@
-<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Projeto Final | Em desenvolvimento</title><meta name="description" content="Página reservada para o projeto final WDD 231."></head><body><main><h1>Projeto Final</h1><p>Esta página será desenvolvida na semana 06.</p><p><a href="../index.html">Voltar à página inicial</a></p></main></body></html>
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Início | Bonjour Paris!</title>
+    <meta name="description" content="Guia de viagem para Paris com atrações, favoritos e planejamento de passeios.">
+    <meta name="author" content="Michelle Barbosa Rodrigues Amorim">
+    <meta name="theme-color" content="#6b3f50">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:title" content="Início | Bonjour Paris!">
+    <meta property="og:description"
+        content="Guia de viagem para Paris com atrações, favoritos e planejamento de passeios.">
+    <meta property="og:url" content="https://michellebrod.github.io/wdd231/projeto-final/index.html">
+    <meta property="og:image"
+        content="https://michellebrod.github.io/wdd231/projeto-final/imagens/compartilhamento.svg">
+    <link rel="icon" href="imagens/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="estilos/estilo.css">
+    <script src="scripts/inicio.js" type="module"></script>
+</head>
+
+<body>
+    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+    <header class="topo">
+        <div class="container topo-conteudo"><a href="index.html" class="marca"
+                aria-label="Bonjour Paris! Página inicial"><span class="marca-simbolo"
+                    aria-hidden="true">B</span><span><span class="marca-nome">Bonjour Paris!</span><span
+                        class="marca-legenda">Meu Guia de Viagem</span></span></a><button type="button"
+                class="botao-menu" id="botao-menu" aria-controls="menu-principal" aria-expanded="false"
+                aria-label="Abrir menu">☰</button></div>
+    </header>
+    <nav class="navegacao" aria-label="Navegação principal">
+        <div class="container">
+            <ul class="menu" id="menu-principal">
+                <li><a href="index.html" aria-current="page">Início</a></li>
+                <li><a href="atracoes.html">Atrações</a></li>
+                <li><a href="minha-viagem.html">Minha Viagem</a></li>
+            </ul>
+        </div>
+    </nav>
+    <main id="conteudo">
+        <section class="hero">
+            <div class="container">
+                <p class="eyebrow">Um convite para descobrir a Cidade Luz</p>
+                <h1>Paris começa com uma descoberta.</h1>
+                <p>Encontre lugares especiais, salve suas atrações favoritas e planeje passeios no seu ritmo.</p><a
+                    class="botao" href="atracoes.html">Descobrir atrações</a>
+            </div>
+        </section>
+        <section class="secao">
+            <div class="container">
+                <div class="cabecalho-secao">
+                    <div>
+                        <p class="eyebrow">Para começar</p>
+                        <h2>Três atrações para inspirar sua viagem</h2>
+                    </div><a href="atracoes.html">Ver todas as atrações</a>
+                </div>
+                <p id="status-destaques" class="status" role="status">Carregando destaques...</p>
+                <div class="grid-cartoes" id="destaques"></div>
+            </div>
+        </section>
+        <section class="secao secao-fundo">
+            <div class="container">
+                <div class="cabecalho-secao">
+                    <div>
+                        <p class="eyebrow">Como funciona</p>
+                        <h2>Sua viagem, do seu jeito</h2>
+                    </div>
+                </div>
+                <div class="faixa-info">
+                    <article class="painel">
+                        <h3>1. Explore</h3>
+                        <p>Filtre os pontos turísticos por categoria ou procure pelo nome do lugar.</p>
+                    </article>
+                    <article class="painel">
+                        <h3>2. Escolha</h3>
+                        <p>Marque os lugares favoritos. Suas escolhas ficam salvas no navegador.</p>
+                    </article>
+                    <article class="painel">
+                        <h3>3. Planeje</h3>
+                        <p>Consulte sua lista em Minha Viagem e preencha seu planejamento.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+    <dialog class="modal" id="modal-atracao" aria-labelledby="modal-titulo">
+        <h2 id="modal-titulo">Detalhes</h2>
+        <p id="modal-descricao"></p>
+        <p><strong>Região:</strong> <span id="modal-regiao"></span></p>
+        <p><strong>Acesso:</strong> <span id="modal-acesso"></span></p>
+        <p><strong>Dica:</strong> <span id="modal-dica"></span></p><button class="botao" type="button"
+            data-fechar>Fechar detalhes</button>
+    </dialog>
+    <footer class="rodape">
+        <div class="container">
+            <div class="rodape-grid">
+                <div>
+                    <h2>Bonjour Paris!</h2>
+                    <p>Guia educativo para explorar Paris e organizar seus passeios.</p>
+                </div>
+                <div>
+                    <h2>Explorar</h2>
+                    <p><a href="index.html">Início</a></p>
+                    <p><a href="atracoes.html">Atrações</a></p>
+                    <p><a href="minha-viagem.html">Minha Viagem</a></p>
+                </div>
+                <div>
+                    <h2>Projeto acadêmico</h2>
+                    <p>Michelle Barbosa Rodrigues Amorim · WDD 231</p>
+                    <p><a href="atribuicoes.html">Atribuições</a></p>
+                    <p><a href="https://www.youtube.com/" id="link-video">Vídeo de demonstração (adicionar seu link)</a>
+                    </p>
+                </div>
+            </div>
+            <div class="cred"><small>© <span id="ano-atual"></span> Bonjour Paris! · Conteúdo para fins de planejamento
+                    de viagens; confirme condições de visita em canais oficiais.</small></div>
+        </div>
+    </footer>
+</body>
+
+</html>

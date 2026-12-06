@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Confirmação do Planejamento | Bonjour Paris!</title>
+    <meta name="description" content="Confira as informações enviadas no formulário de planejamento de Paris.">
+    <meta name="author" content="Michelle Barbosa Rodrigues Amorim">
+    <meta name="theme-color" content="#6b3f50">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:title" content="Confirmação do Planejamento | Bonjour Paris!">
+    <meta property="og:description" content="Confira as informações enviadas no formulário de planejamento de Paris.">
+    <meta property="og:url" content="https://michellebrod.github.io/wdd231/projeto-final/confirmacao.html">
+    <meta property="og:image"
+        content="https://michellebrod.github.io/wdd231/projeto-final/imagens/compartilhamento.svg">
+    <link rel="icon" href="imagens/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="estilos/estilo.css">
+    <script src="scripts/confirmacao.js" type="module"></script>
+</head>
+
+<body>
+    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+    <header class="topo">
+        <div class="container topo-conteudo"><a href="index.html" class="marca"
+                aria-label="Bonjour Paris! Página inicial"><span class="marca-simbolo"
+                    aria-hidden="true">B</span><span><span class="marca-nome">Bonjour Paris!</span><span
+                        class="marca-legenda">Meu Guia de Viagem</span></span></a><button type="button"
+                class="botao-menu" id="botao-menu" aria-controls="menu-principal" aria-expanded="false"
+                aria-label="Abrir menu">☰</button></div>
+    </header>
+    <nav class="navegacao" aria-label="Navegação principal">
+        <div class="container">
+            <ul class="menu" id="menu-principal">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="atracoes.html">Atrações</a></li>
+                <li><a href="minha-viagem.html">Minha Viagem</a></li>
+            </ul>
+        </div>
+    </nav>
+    <main id="conteudo">
+        <div class="container">
+            <section class="confirmacao">
+                <p class="eyebrow">Planejamento recebido no navegador</p>
+                <h1>Seu resumo de viagem</h1>
+                <p>Estes são os dados enviados no formulário. Este site demonstrativo não envia informações a um
+                    servidor.</p>
+                <dl class="respostas" id="respostas"></dl>
+                <p><a class="botao" href="minha-viagem.html">Voltar ao planejamento</a></p>
+            </section>
+        </div>
+    </main>
+
+    <footer class="rodape">
+        <div class="container">
+            <div class="rodape-grid">
+                <div>
+                    <h2>Bonjour Paris!</h2>
+                    <p>Guia educativo para explorar Paris e organizar seus passeios.</p>
+                </div>
+                <div>
+                    <h2>Explorar</h2>
+                    <p><a href="index.html">Início</a></p>
+                    <p><a href="atracoes.html">Atrações</a></p>
+                    <p><a href="minha-viagem.html">Minha Viagem</a></p>
+                </div>
+                <div>
+                    <h2>Projeto acadêmico</h2>
+                    <p>Michelle Barbosa Rodrigues Amorim · WDD 231</p>
+                    <p><a href="atribuicoes.html">Atribuições</a></p>
+                    <p><a href="https://www.youtube.com/" id="link-video">Vídeo de demonstração (adicionar seu link)</a>
+                    </p>
+                </div>
+            </div>
+            <div class="cred"><small>© <span id="ano-atual"></span> Bonjour Paris! · Conteúdo para fins de planejamento
+                    de viagens; confirme condições de visita em canais oficiais.</small></div>
+        </div>
+    </footer>
+</body>
+
+</html>

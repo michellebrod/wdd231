@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Atrações de Paris | Bonjour Paris!</title>
+    <meta name="description"
+        content="Conheça 18 atrações em Paris com informações, filtros e detalhes para seu roteiro.">
+    <meta name="author" content="Michelle Barbosa Rodrigues Amorim">
+    <meta name="theme-color" content="#6b3f50">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:title" content="Atrações de Paris | Bonjour Paris!">
+    <meta property="og:description"
+        content="Conheça 18 atrações em Paris com informações, filtros e detalhes para seu roteiro.">
+    <meta property="og:url" content="https://michellebrod.github.io/wdd231/projeto-final/atracoes.html">
+    <meta property="og:image"
+        content="https://michellebrod.github.io/wdd231/projeto-final/imagens/compartilhamento.svg">
+    <link rel="icon" href="imagens/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="estilos/estilo.css">
+    <script src="scripts/atracoes.js" type="module"></script>
+</head>
+
+<body>
+    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+    <header class="topo">
+        <div class="container topo-conteudo"><a href="index.html" class="marca"
+                aria-label="Bonjour Paris! Página inicial"><span class="marca-simbolo"
+                    aria-hidden="true">B</span><span><span class="marca-nome">Bonjour Paris!</span><span
+                        class="marca-legenda">Meu Guia de Viagem</span></span></a><button type="button"
+                class="botao-menu" id="botao-menu" aria-controls="menu-principal" aria-expanded="false"
+                aria-label="Abrir menu">☰</button></div>
+    </header>
+    <nav class="navegacao" aria-label="Navegação principal">
+        <div class="container">
+            <ul class="menu" id="menu-principal">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="atracoes.html" aria-current="page">Atrações</a></li>
+                <li><a href="minha-viagem.html">Minha Viagem</a></li>
+            </ul>
+        </div>
+    </nav>
+    <main id="conteudo">
+        <section class="container intro-pagina">
+            <p class="eyebrow">Lugares que merecem uma visita</p>
+            <h1>Descubra Paris</h1>
+            <p>Explore um catálogo de 18 pontos de interesse. Cada cartão apresenta categoria, região, duração estimada
+                e informações de acesso. As ilustrações são criações originais para este projeto.</p>
+        </section>
+        <section class="container secao" aria-label="Catálogo de atrações">
+            <div class="filtros">
+                <div class="campo"><label for="busca">Buscar atração</label><input id="busca" type="search"
+                        placeholder="Ex.: Torre Eiffel, museu, Montmartre"></div>
+                <div class="campo"><label for="categoria">Filtrar por categoria</label><select id="categoria">
+                        <option value="">Todas as categorias</option>
+                    </select></div>
+            </div>
+            <p id="status-atracoes" class="status" role="status">Carregando atrações...</p>
+            <div class="grid-cartoes" id="grade-atracoes"></div>
+        </section>
+    </main>
+    <dialog class="modal" id="modal-atracao" aria-labelledby="modal-titulo">
+        <h2 id="modal-titulo">Detalhes</h2>
+        <p id="modal-descricao"></p>
+        <p><strong>Região:</strong> <span id="modal-regiao"></span></p>
+        <p><strong>Acesso:</strong> <span id="modal-acesso"></span></p>
+        <p><strong>Dica:</strong> <span id="modal-dica"></span></p><button class="botao" type="button"
+            data-fechar>Fechar detalhes</button>
+    </dialog>
+    <footer class="rodape">
+        <div class="container">
+            <div class="rodape-grid">
+                <div>
+                    <h2>Bonjour Paris!</h2>
+                    <p>Guia educativo para explorar Paris e organizar seus passeios.</p>
+                </div>
+                <div>
+                    <h2>Explorar</h2>
+                    <p><a href="index.html">Início</a></p>
+                    <p><a href="atracoes.html">Atrações</a></p>
+                    <p><a href="minha-viagem.html">Minha Viagem</a></p>
+                </div>
+                <div>
+                    <h2>Projeto acadêmico</h2>
+                    <p>Michelle Barbosa Rodrigues Amorim · WDD 231</p>
+                    <p><a href="atribuicoes.html">Atribuições</a></p>
+                    <p><a href="https://www.youtube.com/" id="link-video">Vídeo de demonstração (adicionar seu link)</a>
+                    </p>
+                </div>
+            </div>
+            <div class="cred"><small>© <span id="ano-atual"></span> Bonjour Paris! · Conteúdo para fins de planejamento
+                    de viagens; confirme condições de visita em canais oficiais.</small></div>
+        </div>
+    </footer>
+</body>
+
+</html>

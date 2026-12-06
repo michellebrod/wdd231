@@ -1,0 +1,200 @@
+[
+  {
+    "id": "torre-eiffel",
+    "nome": "Torre Eiffel",
+    "categoria": "Monumentos",
+    "bairro": "Champ de Mars",
+    "duracao": "1 a 2 horas",
+    "acesso": "Ingresso para subir",
+    "descricao": "O símbolo mais conhecido de Paris, com vistas panorâmicas e belos jardins ao redor.",
+    "dica": "Contemplar a torre a partir do Trocadéro.",
+    "imagem": "imagens/torre-eiffel.webp"
+  },
+  {
+    "id": "museu-louvre",
+    "nome": "Museu do Louvre",
+    "categoria": "Museus",
+    "bairro": "1º arrondissement",
+    "duracao": "3 a 4 horas",
+    "acesso": "Ingresso pago",
+    "descricao": "Um dos museus de arte mais importantes do mundo, famoso também pela sua pirâmide de vidro.",
+    "dica": "Planejar antecipadamente as obras que deseja conhecer.",
+    "imagem": "imagens/museu-louvre.webp"
+  },
+  {
+    "id": "notre-dame",
+    "nome": "Catedral de Notre-Dame",
+    "categoria": "História",
+    "bairro": "Île de la Cité",
+    "duracao": "1 a 2 horas",
+    "acesso": "Consultar acesso",
+    "descricao": "Uma referência da arquitetura gótica francesa, situada em uma ilha no rio Sena.",
+    "dica": "Passear pelas margens da Île de la Cité.",
+    "imagem": "imagens/notre-dame.webp"
+  },
+  {
+    "id": "arco-triunfo",
+    "nome": "Arco do Triunfo",
+    "categoria": "Monumentos",
+    "bairro": "Champs-Élysées",
+    "duracao": "1 hora",
+    "acesso": "Ingresso para terraço",
+    "descricao": "Monumento na Praça Charles de Gaulle, ligado a importantes acontecimentos da história francesa.",
+    "dica": "Observar a vista das avenidas que partem da praça.",
+    "imagem": "imagens/arco-triunfo.webp"
+  },
+  {
+    "id": "sacre-coeur",
+    "nome": "Basílica de Sacré-Cœur",
+    "categoria": "História",
+    "bairro": "Montmartre",
+    "duracao": "1 a 2 horas",
+    "acesso": "Consultar acesso",
+    "descricao": "Basílica de cúpulas brancas no alto da colina de Montmartre.",
+    "dica": "Apreciar a vista da cidade nas escadarias.",
+    "imagem": "imagens/sacre-coeur.webp"
+  },
+  {
+    "id": "jardim-luxemburgo",
+    "nome": "Jardim de Luxemburgo",
+    "categoria": "Jardins",
+    "bairro": "6º arrondissement",
+    "duracao": "1 a 2 horas",
+    "acesso": "Entrada do jardim gratuita",
+    "descricao": "Um jardim tradicional com caminhos arborizados, fontes e espaços de descanso.",
+    "dica": "Reservar tempo para caminhar com calma.",
+    "imagem": "imagens/jardim-luxemburgo.webp"
+  },
+  {
+    "id": "museu-orsay",
+    "nome": "Museu d’Orsay",
+    "categoria": "Museus",
+    "bairro": "Margem esquerda do Sena",
+    "duracao": "2 a 3 horas",
+    "acesso": "Ingresso pago",
+    "descricao": "Museu conhecido por obras de arte do século XIX em uma antiga estação ferroviária.",
+    "dica": "Explorar a arquitetura da antiga estação.",
+    "imagem": "imagens/museu-orsay.webp"
+  },
+  {
+    "id": "jardim-tuileries",
+    "nome": "Jardim das Tulherias",
+    "categoria": "Jardins",
+    "bairro": "Entre Louvre e Concorde",
+    "duracao": "1 hora",
+    "acesso": "Entrada do jardim gratuita",
+    "descricao": "Jardim histórico que conecta a região do Louvre à Praça da Concórdia.",
+    "dica": "Fazer uma pausa ao ar livre entre passeios.",
+    "imagem": "imagens/jardim-tuileries.webp"
+  },
+  {
+    "id": "sainte-chapelle",
+    "nome": "Sainte-Chapelle",
+    "categoria": "História",
+    "bairro": "Île de la Cité",
+    "duracao": "1 hora",
+    "acesso": "Ingresso pago",
+    "descricao": "Capela gótica celebrada pelos seus impressionantes vitrais coloridos.",
+    "dica": "Observar a luz atravessando os vitrais.",
+    "imagem": "imagens/sainte-chapelle.webp"
+  },
+  {
+    "id": "palais-garnier",
+    "nome": "Palais Garnier",
+    "categoria": "História",
+    "bairro": "9º arrondissement",
+    "duracao": "1 a 2 horas",
+    "acesso": "Consultar visita",
+    "descricao": "Ópera monumental com uma arquitetura rica em detalhes e decoração.",
+    "dica": "Conhecer o grandioso hall de entrada.",
+    "imagem": "imagens/palais-garnier.webp"
+  },
+  {
+    "id": "centro-pompidou",
+    "nome": "Centro Pompidou",
+    "categoria": "Museus",
+    "bairro": "Beaubourg",
+    "duracao": "1 a 2 horas",
+    "acesso": "Consultar programação",
+    "descricao": "Centro cultural conhecido pela arquitetura contemporânea e por sua relação com a arte moderna.",
+    "dica": "Verificar a programação e eventuais obras antes da visita.",
+    "imagem": "imagens/centro-pompidou.webp"
+  },
+  {
+    "id": "pont-alexandre",
+    "nome": "Ponte Alexandre III",
+    "categoria": "Passeios",
+    "bairro": "Rio Sena",
+    "duracao": "30 a 45 minutos",
+    "acesso": "Passeio gratuito",
+    "descricao": "Ponte ornamentada que oferece belas perspectivas do Sena e de monumentos próximos.",
+    "dica": "Fotografar os detalhes dourados da ponte.",
+    "imagem": "imagens/pont-alexandre.webp"
+  },
+  {
+    "id": "place-vosges",
+    "nome": "Place des Vosges",
+    "categoria": "Passeios",
+    "bairro": "Le Marais",
+    "duracao": "1 hora",
+    "acesso": "Praça pública gratuita",
+    "descricao": "Praça histórica com galerias, jardins e fachadas elegantes.",
+    "dica": "Explorar as ruas do bairro Le Marais.",
+    "imagem": "imagens/place-vosges.webp"
+  },
+  {
+    "id": "canal-saint-martin",
+    "nome": "Canal Saint-Martin",
+    "categoria": "Passeios",
+    "bairro": "10º arrondissement",
+    "duracao": "1 a 2 horas",
+    "acesso": "Passeio gratuito",
+    "descricao": "Região conhecida por suas pontes, cafés e atmosfera descontraída.",
+    "dica": "Caminhar pelas margens do canal.",
+    "imagem": "imagens/canal-saint-martin.webp"
+  },
+  {
+    "id": "jardim-plantas",
+    "nome": "Jardin des Plantes",
+    "categoria": "Jardins",
+    "bairro": "5º arrondissement",
+    "duracao": "1 a 2 horas",
+    "acesso": "Jardins gratuitos; outras áreas variam",
+    "descricao": "Conjunto de jardins botânicos e espaços ligados à história natural.",
+    "dica": "Apreciar a diversidade de plantas e caminhos.",
+    "imagem": "imagens/jardim-plantas.webp"
+  },
+  {
+    "id": "pantheon",
+    "nome": "Panteão de Paris",
+    "categoria": "História",
+    "bairro": "Quartier Latin",
+    "duracao": "1 a 2 horas",
+    "acesso": "Ingresso pago",
+    "descricao": "Edifício neoclássico ligado à memória de personalidades da história francesa.",
+    "dica": "Combinar a visita com um passeio pelo Quartier Latin.",
+    "imagem": "imagens/pantheon.webp"
+  },
+  {
+    "id": "galeries-lafayette",
+    "nome": "Galeries Lafayette Haussmann",
+    "categoria": "Passeios",
+    "bairro": "Boulevard Haussmann",
+    "duracao": "1 a 2 horas",
+    "acesso": "Acesso à loja gratuito",
+    "descricao": "Loja de departamentos famosa pela cúpula e pela arquitetura interna.",
+    "dica": "Observar a cúpula central da loja.",
+    "imagem": "imagens/galeries-lafayette.webp"
+  },
+  {
+    "id": "moulin-rouge",
+    "nome": "Moulin Rouge",
+    "categoria": "História",
+    "bairro": "Pigalle",
+    "duracao": "30 minutos no exterior",
+    "acesso": "Espetáculos pagos",
+    "descricao": "Fachada do famoso cabaré de Montmartre, conhecido pelo moinho vermelho.",
+    "dica": "Combinar a parada com um passeio por Montmartre.",
+    "imagem": "imagens/moulin-rouge.webp"
+  }
+]
