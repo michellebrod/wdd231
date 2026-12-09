@@ -185,10 +185,10 @@ img {
 
 .hero {
     background-color: var(--vinho-escuro);
-    background-image: linear-gradient(90deg, #4c2635ed 0%, #4c2635cc 42%, #4c263599 100%),
-        url('../imagens/paris-panorama.svg');
-    background-position: center, 72% center;
-    background-size: cover, auto 100%;
+    background-image: linear-gradient(90deg, #4c2635ed 0%, #4c2635d9 42%, #4c2635b3 100%),
+        url('../imagens/fotos/paris-sena.webp');
+    background-position: center, 50% center;
+    background-size: cover;
     background-repeat: no-repeat;
     min-height: 460px;
     display: grid;
@@ -214,7 +214,7 @@ img {
 
 .hero .eyebrow {
     font-size: .78rem;
-    color: #f0d5cc;
+    color: var(--creme);
     margin-bottom: 1.5rem
 }
 
@@ -303,6 +303,10 @@ img {
     width: 100%;
     aspect-ratio: 8/5;
     object-fit: cover
+}
+
+.cartao img[src$="/torre-eiffel.webp"] {
+    object-position: center top
 }
 
 .cartao-corpo {
@@ -502,24 +506,99 @@ img {
     width: 100%
 }
 
-.confirmacao {
-    max-width: 780px;
-    margin: 3rem auto;
-    padding: 2rem;
-    background: #fff;
-    border: 1px solid var(--borda);
-    border-radius: 12px
+.pagina-auxiliar {
+    padding-block: 2.5rem 3.5rem
+}
+
+.caminho ol {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .6rem;
+    padding: 0;
+    margin: 0 0 1.5rem;
+    list-style: none;
+    font-size: .9rem
+}
+
+.caminho li + li::before {
+    content: '›';
+    margin-right: .6rem;
+    color: var(--vinho)
+}
+
+.caminho [aria-current=page] {
+    font-weight: 700
+}
+
+.cabecalho-interno {
+    max-width: 840px;
+    margin-bottom: 2rem
+}
+
+.cabecalho-interno h1 {
+    font-size: clamp(2.1rem, 4.5vw, 3.6rem);
+    margin-bottom: 1rem
+}
+
+.confirmacao-layout,
+.atribuicoes-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
+    gap: 1.5rem
+}
+
+.confirmacao-layout > *,
+.atribuicoes-layout > * {
+    min-width: 0;
+    overflow-wrap: anywhere
+}
+
+.confirmacao-layout h2,
+.creditos-projeto h2,
+.atribuicoes-layout > section > h2 {
+    font-size: 1.6rem;
+    color: var(--vinho-escuro)
+}
+
+.proximos-passos {
+    background: var(--bege)
+}
+
+.proximos-passos ol {
+    padding-left: 1.25rem
+}
+
+.proximos-passos li {
+    margin-bottom: .9rem
+}
+
+.acoes-resumo {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 1.5rem
 }
 
 .respostas {
     display: grid;
-    gap: .6rem
+    grid-template-columns: minmax(0, 1fr);
+    gap: .8rem;
+    margin-bottom: 0
 }
 
 .respostas div {
-    padding: .65rem;
-    border-bottom: 1px solid var(--borda);
+    min-width: 0;
+    padding: .85rem;
+    background: var(--creme);
+    border: 1px solid var(--borda);
+    border-radius: 8px;
     overflow-wrap: anywhere
+}
+
+.respostas div:last-child {
+    grid-column: 1 / -1
 }
 
 .respostas dt {
@@ -585,8 +664,62 @@ img {
     padding-top: 1rem
 }
 
-.lista-atribuicoes li {
-    margin-bottom: .6rem
+.fontes-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+    padding: 0;
+    margin: 0;
+    list-style: none
+}
+
+.fontes-grid .painel {
+    height: 100%
+}
+
+.fontes-grid p:last-child {
+    margin-bottom: 0
+}
+
+.nota-fontes {
+    padding: 1rem;
+    border-left: 3px solid var(--vinho);
+    background: var(--bege);
+    border-radius: 0 8px 8px 0
+}
+
+.creditos-fotos {
+    margin-top: 3rem
+}
+
+.fotografias-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+    list-style: none;
+    padding: 0
+}
+
+.fotografias-grid li {
+    min-width: 0;
+    padding: 1.2rem;
+    border: 1px solid var(--borda);
+    border-radius: 12px;
+    background: var(--branco);
+    overflow-wrap: anywhere
+}
+
+.fotografias-grid h3 {
+    margin-bottom: .6rem;
+    color: var(--vinho-escuro)
+}
+
+.fotografias-grid p {
+    margin-bottom: .5rem
+}
+
+.fotografias-grid p:last-child {
+    margin-bottom: 0
 }
 
 .sr-only {
@@ -613,6 +746,12 @@ img {
 }
 
 @media(min-width:640px) {
+    .respostas,
+    .fontes-grid,
+    .fotografias-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr))
+    }
+
     .grid-cartoes {
         grid-template-columns: repeat(2, minmax(0, 1fr))
     }
@@ -631,10 +770,19 @@ img {
 }
 
 @media(min-width:900px) {
+    .confirmacao-layout {
+        grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr)
+    }
+
+    .atribuicoes-layout {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.8fr)
+    }
+
     .hero {
-        background-image: linear-gradient(90deg, #4c263580 0%, #4c26356b 50%, #4c263500 85%),
-            url('../imagens/paris-panorama.svg');
-        background-position: center, right center
+        background-image: linear-gradient(90deg, #4c2635 0%, #4c2635 48%, #4c263599 70%, #4c26351f 100%),
+            url('../imagens/fotos/paris-sena.webp');
+        background-position: center, right 15%;
+        background-size: cover, auto 130%
     }
 
     .botao-menu {

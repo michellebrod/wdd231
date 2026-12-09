@@ -8,7 +8,8 @@
     "acesso": "Ingresso para subir",
     "descricao": "O símbolo mais conhecido de Paris, com vistas panorâmicas e belos jardins ao redor.",
     "dica": "Contemplar a torre a partir do Trocadéro.",
-    "imagem": "imagens/torre-eiffel.webp"
+    "imagem": "imagens/fotos/torre-eiffel.webp",
+    "descricaoImagem": "Torre Eiffel vista do Champ de Mars durante o dia, sob céu azul."
   },
   {
     "id": "museu-louvre",
@@ -19,7 +20,8 @@
     "acesso": "Ingresso pago",
     "descricao": "Um dos museus de arte mais importantes do mundo, famoso também pela sua pirâmide de vidro.",
     "dica": "Planejar antecipadamente as obras que deseja conhecer.",
-    "imagem": "imagens/museu-louvre.webp"
+    "imagem": "imagens/fotos/museu-louvre.webp",
+    "descricaoImagem": "Pirâmide de vidro do Louvre entre as fachadas do palácio e visitantes no pátio."
   },
   {
     "id": "notre-dame",
@@ -30,7 +32,8 @@
     "acesso": "Consultar acesso",
     "descricao": "Uma referência da arquitetura gótica francesa, situada em uma ilha no rio Sena.",
     "dica": "Passear pelas margens da Île de la Cité.",
-    "imagem": "imagens/notre-dame.webp"
+    "imagem": "imagens/fotos/notre-dame.webp",
+    "descricaoImagem": "Torres e rosácea da fachada de Notre-Dame vistas de baixo."
   },
   {
     "id": "arco-triunfo",
@@ -41,7 +44,8 @@
     "acesso": "Ingresso para terraço",
     "descricao": "Monumento na Praça Charles de Gaulle, ligado a importantes acontecimentos da história francesa.",
     "dica": "Observar a vista das avenidas que partem da praça.",
-    "imagem": "imagens/arco-triunfo.webp"
+    "imagem": "imagens/fotos/arco-triunfo.webp",
+    "descricaoImagem": "Arco do Triunfo com bandeira francesa, árvores e trânsito ao redor."
   },
   {
     "id": "sacre-coeur",
@@ -52,7 +56,8 @@
     "acesso": "Consultar acesso",
     "descricao": "Basílica de cúpulas brancas no alto da colina de Montmartre.",
     "dica": "Apreciar a vista da cidade nas escadarias.",
-    "imagem": "imagens/sacre-coeur.webp"
+    "imagem": "imagens/fotos/sacre-coeur.webp",
+    "descricaoImagem": "Fachada e cúpulas da Basílica de Sacré-Cœur acima das escadarias."
   },
   {
     "id": "jardim-luxemburgo",
@@ -63,7 +68,8 @@
     "acesso": "Entrada do jardim gratuita",
     "descricao": "Um jardim tradicional com caminhos arborizados, fontes e espaços de descanso.",
     "dica": "Reservar tempo para caminhar com calma.",
-    "imagem": "imagens/jardim-luxemburgo.webp"
+    "imagem": "imagens/fotos/jardim-luxemburgo.webp",
+    "descricaoImagem": "Jardins floridos e gramados diante do Palácio de Luxemburgo ao fim da tarde."
   },
   {
     "id": "museu-orsay",
@@ -74,7 +80,8 @@
     "acesso": "Ingresso pago",
     "descricao": "Museu conhecido por obras de arte do século XIX em uma antiga estação ferroviária.",
     "dica": "Explorar a arquitetura da antiga estação.",
-    "imagem": "imagens/museu-orsay.webp"
+    "imagem": "imagens/fotos/museu-orsay.webp",
+    "descricaoImagem": "Fachada do Museu d’Orsay, com relógio e visitantes na entrada."
   },
   {
     "id": "jardim-tuileries",
@@ -85,7 +92,8 @@
     "acesso": "Entrada do jardim gratuita",
     "descricao": "Jardim histórico que conecta a região do Louvre à Praça da Concórdia.",
     "dica": "Fazer uma pausa ao ar livre entre passeios.",
-    "imagem": "imagens/jardim-tuileries.webp"
+    "imagem": "imagens/fotos/jardim-tuileries.webp",
+    "descricaoImagem": "Caminho entre duas fileiras de árvores no Jardim das Tulherias."
   },
   {
     "id": "sainte-chapelle",
@@ -96,7 +104,8 @@
     "acesso": "Ingresso pago",
     "descricao": "Capela gótica celebrada pelos seus impressionantes vitrais coloridos.",
     "dica": "Observar a luz atravessando os vitrais.",
-    "imagem": "imagens/sainte-chapelle.webp"
+    "imagem": "imagens/fotos/sainte-chapelle.webp",
+    "descricaoImagem": "Vitrais coloridos e altar no interior da Sainte-Chapelle."
   },
   {
     "id": "palais-garnier",
@@ -107,7 +116,8 @@
     "acesso": "Consultar visita",
     "descricao": "Ópera monumental com uma arquitetura rica em detalhes e decoração.",
     "dica": "Conhecer o grandioso hall de entrada.",
-    "imagem": "imagens/palais-garnier.webp"
+    "imagem": "imagens/fotos/palais-garnier.webp",
+    "descricaoImagem": "Fachada do Palais Garnier vista da praça, com estátuas douradas no telhado."
   },
   {
     "id": "centro-pompidou",
@@ -118,7 +128,8 @@
     "acesso": "Consultar programação",
     "descricao": "Centro cultural conhecido pela arquitetura contemporânea e por sua relação com a arte moderna.",
     "dica": "Verificar a programação e eventuais obras antes da visita.",
-    "imagem": "imagens/centro-pompidou.webp"
+    "imagem": "imagens/fotos/centro-pompidou.webp",
+    "descricaoImagem": "Fachada do Centro Pompidou com estrutura metálica e escadas rolantes externas."
   },
   {
     "id": "pont-alexandre",
@@ -129,7 +140,8 @@
     "acesso": "Passeio gratuito",
     "descricao": "Ponte ornamentada que oferece belas perspectivas do Sena e de monumentos próximos.",
     "dica": "Fotografar os detalhes dourados da ponte.",
-    "imagem": "imagens/pont-alexandre.webp"
+    "imagem": "imagens/fotos/pont-alexandre.webp",
+    "descricaoImagem": "Ponte Alexandre III sobre o rio Sena, com postes ornamentados e esculturas douradas."
   },
   {
     "id": "place-vosges",
@@ -140,7 +152,8 @@
     "acesso": "Praça pública gratuita",
     "descricao": "Praça histórica com galerias, jardins e fachadas elegantes.",
     "dica": "Explorar as ruas do bairro Le Marais.",
-    "imagem": "imagens/place-vosges.webp"
+    "imagem": "imagens/fotos/place-vosges.webp",
+    "descricaoImagem": "Jardins, fonte e fachadas de tijolos da Place des Vosges ao pôr do sol."
   },
   {
     "id": "canal-saint-martin",
@@ -151,7 +164,8 @@
     "acesso": "Passeio gratuito",
     "descricao": "Região conhecida por suas pontes, cafés e atmosfera descontraída.",
     "dica": "Caminhar pelas margens do canal.",
-    "imagem": "imagens/canal-saint-martin.webp"
+    "imagem": "imagens/fotos/canal-saint-martin.webp",
+    "descricaoImagem": "Canal Saint-Martin entre margens arborizadas, visto de uma ponte."
   },
   {
     "id": "jardim-plantas",
@@ -162,7 +176,8 @@
     "acesso": "Jardins gratuitos; outras áreas variam",
     "descricao": "Conjunto de jardins botânicos e espaços ligados à história natural.",
     "dica": "Apreciar a diversidade de plantas e caminhos.",
-    "imagem": "imagens/jardim-plantas.webp"
+    "imagem": "imagens/fotos/jardim-plantas.webp",
+    "descricaoImagem": "Estátua de Buffon diante dos canteiros e caminhos do Jardin des Plantes."
   },
   {
     "id": "pantheon",
@@ -173,7 +188,8 @@
     "acesso": "Ingresso pago",
     "descricao": "Edifício neoclássico ligado à memória de personalidades da história francesa.",
     "dica": "Combinar a visita com um passeio pelo Quartier Latin.",
-    "imagem": "imagens/pantheon.webp"
+    "imagem": "imagens/fotos/pantheon.webp",
+    "descricaoImagem": "Fachada com colunas e cúpula do Panteão de Paris sob céu azul."
   },
   {
     "id": "galeries-lafayette",
@@ -184,7 +200,8 @@
     "acesso": "Acesso à loja gratuito",
     "descricao": "Loja de departamentos famosa pela cúpula e pela arquitetura interna.",
     "dica": "Observar a cúpula central da loja.",
-    "imagem": "imagens/galeries-lafayette.webp"
+    "imagem": "imagens/fotos/galeries-lafayette.webp",
+    "descricaoImagem": "Cúpula de vidro e decoração dourada das Galeries Lafayette, vistas do interior."
   },
   {
     "id": "moulin-rouge",
@@ -195,6 +212,7 @@
     "acesso": "Espetáculos pagos",
     "descricao": "Fachada do famoso cabaré de Montmartre, conhecido pelo moinho vermelho.",
     "dica": "Combinar a parada com um passeio por Montmartre.",
-    "imagem": "imagens/moulin-rouge.webp"
+    "imagem": "imagens/fotos/moulin-rouge.webp",
+    "descricaoImagem": "Moinho vermelho e letreiro do Moulin Rouge durante o dia."
   }
 ]

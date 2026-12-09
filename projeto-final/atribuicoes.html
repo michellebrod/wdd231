@@ -23,9 +23,8 @@
 <body>
     <a class="pular" href="#conteudo">Pular para o conteúdo</a>
     <header class="topo">
-        <div class="container topo-conteudo"><a href="index.html" class="marca"
-                aria-label="Bonjour Paris! Página inicial"><span class="marca-simbolo"
-                    aria-hidden="true">B</span><span><span class="marca-nome">Bonjour Paris!</span><span
+        <div class="container topo-conteudo"><a href="index.html" class="marca"><span class="marca-simbolo"
+                    aria-hidden="true">B</span><span><span class="marca-nome">Bonjour Paris!</span> <span
                         class="marca-legenda">Meu Guia de Viagem</span></span></a><button type="button"
                 class="botao-menu" id="botao-menu" aria-controls="menu-principal" aria-expanded="false"
                 aria-label="Abrir menu">☰</button></div>
@@ -40,21 +39,52 @@
         </div>
     </nav>
     <main id="conteudo">
-        <div class="container">
-            <section class="confirmacao">
+        <div class="container pagina-auxiliar">
+            <header class="cabecalho-interno">
+                <p class="eyebrow">Conheça as referências do guia</p>
                 <h1>Atribuições e fontes</h1>
-                <p>As ilustrações WebP, o panorama vetorial de Paris do banner e o favicon SVG foram criados para este
-                    projeto. Os textos turísticos são resumos originais de caráter informativo e não substituem os canais
-                    oficiais.</p>
-                <ul class="lista-atribuicoes">
-                    <li><a href="https://parisjetaime.com/">Paris je t’aime — Site oficial de turismo de Paris</a>:
-                        referência geral para turismo e atrações.</li>
-                    <li><a href="https://www.paris.fr/">Ville de Paris</a>: informações institucionais da cidade.</li>
-                    <li><a href="https://www.louvre.fr/">Musée du Louvre</a>: informações institucionais do museu.</li>
-                    <li><a href="https://www.toureiffel.paris/">Torre Eiffel</a>: informações sobre a atração.</li>
-                </ul>
-                <p>Preços, horários, disponibilidade e condições de acesso podem mudar. Verifique os sites oficiais
-                    antes de planejar sua visita.</p><a class="botao" href="index.html">Voltar ao início</a>
+                <p>Referências para conhecer Paris e créditos dos elementos criados para este projeto.</p>
+            </header>
+            <div class="atribuicoes-layout">
+                <section class="painel creditos-projeto" aria-labelledby="titulo-creditos">
+                    <h2 id="titulo-creditos">Criações do projeto</h2>
+                    <p>O favicon e a identidade visual foram criados para este projeto. As fotografias são de seus
+                        respectivos autores, identificados nos créditos abaixo.</p>
+                    <p>Os textos turísticos são resumos originais de caráter informativo e não substituem os canais
+                        oficiais.</p>
+                    <p class="nota-fontes">Preços, horários, disponibilidade e condições de acesso podem mudar.
+                        Verifique os sites oficiais antes de planejar sua visita.</p>
+                    <a class="botao" href="index.html">Voltar ao início</a>
+                </section>
+                <section aria-labelledby="titulo-fontes">
+                    <h2 id="titulo-fontes">Fontes consultadas</h2>
+                    <ul class="fontes-grid">
+                        <li class="painel">
+                            <h3><a href="https://parisjetaime.com/">Paris je t’aime</a></h3>
+                            <p>Site oficial de turismo de Paris: referência geral para turismo e atrações.</p>
+                        </li>
+                        <li class="painel">
+                            <h3><a href="https://www.paris.fr/">Ville de Paris</a></h3>
+                            <p>Informações institucionais da cidade.</p>
+                        </li>
+                        <li class="painel">
+                            <h3><a href="https://www.louvre.fr/">Musée du Louvre</a></h3>
+                            <p>Informações institucionais do museu.</p>
+                        </li>
+                        <li class="painel">
+                            <h3><a href="https://www.toureiffel.paris/">Torre Eiffel</a></h3>
+                            <p>Informações sobre a atração.</p>
+                        </li>
+                    </ul>
+                </section>
+            </div>
+            <section class="creditos-fotos" aria-labelledby="titulo-fotografias">
+                <p class="eyebrow">Paris em fotografias</p>
+                <h2 id="titulo-fotografias">Créditos das imagens</h2>
+                <p>Fotografias obtidas no Wikimedia Commons, redimensionadas e comprimidas em WebP. O enquadramento
+                    se adapta aos cartões e ao banner. As versões usadas mantêm a licença indicada em cada crédito.</p>
+                <p id="status-creditos" class="status" role="status">Carregando créditos das fotografias...</p>
+                <ul class="fotografias-grid" id="creditos-fotografias"></ul>
             </section>
         </div>
     </main>

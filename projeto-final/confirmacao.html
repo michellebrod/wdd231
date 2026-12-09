@@ -23,9 +23,8 @@
 <body>
     <a class="pular" href="#conteudo">Pular para o conteúdo</a>
     <header class="topo">
-        <div class="container topo-conteudo"><a href="index.html" class="marca"
-                aria-label="Bonjour Paris! Página inicial"><span class="marca-simbolo"
-                    aria-hidden="true">B</span><span><span class="marca-nome">Bonjour Paris!</span><span
+        <div class="container topo-conteudo"><a href="index.html" class="marca"><span class="marca-simbolo"
+                    aria-hidden="true">B</span><span><span class="marca-nome">Bonjour Paris!</span> <span
                         class="marca-legenda">Meu Guia de Viagem</span></span></a><button type="button"
                 class="botao-menu" id="botao-menu" aria-controls="menu-principal" aria-expanded="false"
                 aria-label="Abrir menu">☰</button></div>
@@ -40,15 +39,36 @@
         </div>
     </nav>
     <main id="conteudo">
-        <div class="container">
-            <section class="confirmacao">
+        <div class="container pagina-auxiliar">
+            <nav class="caminho" aria-label="Você está aqui">
+                <ol>
+                    <li><a href="minha-viagem.html">Minha Viagem</a></li>
+                    <li aria-current="page">Confirmação</li>
+                </ol>
+            </nav>
+            <header class="cabecalho-interno">
                 <p class="eyebrow">Planejamento recebido no navegador</p>
                 <h1>Seu resumo de viagem</h1>
-                <p>Estes são os dados enviados no formulário. Este site demonstrativo não envia informações a um
-                    servidor.</p>
-                <dl class="respostas" id="respostas"></dl>
-                <p><a class="botao" href="minha-viagem.html">Voltar ao planejamento</a></p>
-            </section>
+                <p>Revise as informações do seu planejamento e continue organizando seu roteiro.</p>
+            </header>
+            <div class="confirmacao-layout">
+                <section class="painel resumo-viagem" aria-labelledby="titulo-resumo">
+                    <h2 id="titulo-resumo">Dados do planejamento</h2>
+                    <dl class="respostas" id="respostas"></dl>
+                </section>
+                <aside class="painel proximos-passos" aria-labelledby="titulo-proximos-passos">
+                    <h2 id="titulo-proximos-passos">Prepare seus próximos passos</h2>
+                    <ol>
+                        <li>Revise a data, os participantes e as atrações que escolheu.</li>
+                        <li>Consulte os canais oficiais antes de definir horários e ingressos.</li>
+                        <li>Volte ao seu roteiro para continuar explorando os lugares favoritos.</li>
+                    </ol>
+                    <div class="acoes-resumo">
+                        <a class="botao" href="minha-viagem.html">Voltar ao planejamento</a>
+                        <a href="atracoes.html">Explorar mais atrações</a>
+                    </div>
+                </aside>
+            </div>
         </div>
     </main>
 

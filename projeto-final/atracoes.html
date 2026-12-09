@@ -25,9 +25,8 @@
 <body>
     <a class="pular" href="#conteudo">Pular para o conteúdo</a>
     <header class="topo">
-        <div class="container topo-conteudo"><a href="index.html" class="marca"
-                aria-label="Bonjour Paris! Página inicial"><span class="marca-simbolo"
-                    aria-hidden="true">B</span><span><span class="marca-nome">Bonjour Paris!</span><span
+        <div class="container topo-conteudo"><a href="index.html" class="marca"><span class="marca-simbolo"
+                    aria-hidden="true">B</span><span><span class="marca-nome">Bonjour Paris!</span> <span
                         class="marca-legenda">Meu Guia de Viagem</span></span></a><button type="button"
                 class="botao-menu" id="botao-menu" aria-controls="menu-principal" aria-expanded="false"
                 aria-label="Abrir menu">☰</button></div>
@@ -46,9 +45,10 @@
             <p class="eyebrow">Lugares que merecem uma visita</p>
             <h1>Descubra Paris</h1>
             <p>Explore um catálogo de 18 pontos de interesse. Cada cartão apresenta categoria, região, duração estimada
-                e informações de acesso. As ilustrações são criações originais para este projeto.</p>
+                e informações de acesso, com fotografias reais dos lugares para inspirar sua visita.</p>
         </section>
-        <section class="container secao" aria-label="Catálogo de atrações">
+        <section class="container secao" aria-labelledby="titulo-catalogo">
+            <h2 class="sr-only" id="titulo-catalogo">Catálogo de atrações</h2>
             <div class="filtros">
                 <div class="campo"><label for="busca">Buscar atração</label><input id="busca" type="search"
                         placeholder="Ex.: Torre Eiffel, museu, Montmartre"></div>
