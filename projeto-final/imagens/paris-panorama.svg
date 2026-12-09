@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="640" viewBox="0 0 1600 640" fill="none">
+  <defs>
+    <linearGradient id="ceu" x1="0" y1="320" x2="1600" y2="180" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4c2635"/>
+      <stop offset=".45" stop-color="#704655"/>
+      <stop offset="1" stop-color="#c99b99"/>
+    </linearGradient>
+    <radialGradient id="luz" cx="0" cy="0" r="1" gradientTransform="translate(1290 225) rotate(90) scale(400 460)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f5e8df" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#f5e8df" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rio" x1="1200" y1="548" x2="1200" y2="640" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9a707c"/>
+      <stop offset="1" stop-color="#704655"/>
+    </linearGradient>
+    <pattern id="janelas" width="22" height="24" patternUnits="userSpaceOnUse">
+      <path d="M9 8v7" stroke="#f5e8df" stroke-opacity=".22" stroke-width="3"/>
+    </pattern>
+    <g id="predio">
+      <path d="M0 0h74v94H0z" fill="#71515f"/>
+      <path d="M-5 0 7-20h60L79 0z" fill="#62414f"/>
+      <path d="M15-18v-12h7v12m31 0v-12h7v12" stroke="#62414f" stroke-width="5"/>
+      <path d="M0 4h74v85H0z" fill="url(#janelas)"/>
+      <path d="M0 29h74M0 57h74" stroke="#d3aca8" stroke-opacity=".18"/>
+    </g>
+  </defs>
+
+  <path fill="url(#ceu)" d="M0 0h1600v640H0z"/>
+  <path fill="url(#luz)" d="M0 0h1600v640H0z"/>
+  <circle cx="1320" cy="183" r="105" fill="#f5e8df" opacity=".15"/>
+  <circle cx="1320" cy="183" r="79" fill="#f5e8df" opacity=".3"/>
+
+  <!-- Brume et toits de Paris. -->
+  <path d="M600 487h80v-22h26v-16h44v16h33v22h51v-38h58v-13h33v13h49v38h47v-14h75v-24h55v24h57v14h71v-35h54v-19h40v19h70v35h39v-24h70v-18h39v18h54v24h69v-34h41v-20h38v20h66v34h47v-19h71v19h64v153H600z" fill="#e3beb5" opacity=".17"/>
+  <path d="M690 510c210-34 353-19 500-6s278-21 410-8v144H690z" fill="#b1878d" opacity=".35"/>
+
+  <g opacity=".67">
+    <use href="#predio" x="760" y="466"/>
+    <use href="#predio" x="844" y="481"/>
+    <use href="#predio" x="925" y="452"/>
+    <use href="#predio" x="1008" y="478"/>
+    <use href="#predio" x="1335" y="474"/>
+    <use href="#predio" x="1418" y="453"/>
+    <use href="#predio" x="1501" y="470"/>
+    <use href="#predio" x="1584" y="454"/>
+  </g>
+
+  <!-- Silhouette ajourée de la tour, dessinée en vectoriel. -->
+  <g stroke="#513542" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M1190 60v34" stroke-width="3"/>
+    <path d="M1185 94h10l5 39h-20z" fill="#513542" stroke-width="2"/>
+    <path d="M1182 128c-4 75-12 143-33 222-18 70-52 149-100 208h47c26-64 55-90 94-90s68 26 94 90h47c-48-59-82-138-100-208-21-79-29-147-33-222z" fill="#513542" fill-opacity=".16" stroke-width="5"/>
+    <path d="M1188 135c-2 100-9 184-25 267l-30 76m59-343c2 100 9 184 25 267l30 76" stroke-width="3"/>
+    <path d="m1181 158 20 31-24 31 29 34-36 37 44 39-56 45 69 42m-35-259-18 31 25 31-30 34 37 37-45 39 57 45-69 42" stroke-width="2" opacity=".8"/>
+    <path d="m1143 371 23 35-46 33 29 30-59 33 22 22m125-153-23 35 46 33-29 30 59 33-22 22" stroke-width="3"/>
+    <path d="M1115 430h150v12h-150zM1143 350h94v10h-94z" fill="#76515e" stroke-width="3"/>
+    <path d="M1086 484c28-25 65-38 104-38s76 13 104 38" stroke-width="4"/>
+    <path d="M1046 559h54m180 0h54" stroke-width="7"/>
+    <path d="M1143 355h94m-122 81h150" stroke="#d4aaa3" stroke-opacity=".55" stroke-width="2"/>
+  </g>
+
+  <path d="M630 556c174-10 295 3 432 3h538v81H630z" fill="url(#rio)"/>
+  <path d="M690 555c186-9 275 5 417 5h493" stroke="#dfbbb1" stroke-opacity=".45" stroke-width="2"/>
+  <g stroke="#e7c9bc" stroke-linecap="round" opacity=".22">
+    <path d="M1175 578h55m-85 14h110m-71 15h49m-122 16h166M1404 583h85m-50 23h114M886 585h101m-57 29h84"/>
+  </g>
+  <path d="M0 618c250-22 425-24 635-9 194 13 349 37 534 24 167-12 280-23 431-12v19H0z" fill="#4c2635" opacity=".4"/>
+
+  <g stroke="#654551" stroke-opacity=".55" stroke-width="2" stroke-linecap="round">
+    <path d="M1410 284q7-7 14 0 7-7 14 0m-76-36q5-5 10 0 5-5 10 0"/>
+  </g>
+</svg>

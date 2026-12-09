@@ -184,26 +184,38 @@ img {
 }
 
 .hero {
-    background: linear-gradient(115deg, #502736dd, #6b3f5070), url('../imagens/torre-eiffel.webp') center/cover;
-    min-height: 400px;
+    background-color: var(--vinho-escuro);
+    background-image: linear-gradient(90deg, #4c2635ed 0%, #4c2635cc 42%, #4c263599 100%),
+        url('../imagens/paris-panorama.svg');
+    background-position: center, 72% center;
+    background-size: cover, auto 100%;
+    background-repeat: no-repeat;
+    min-height: 460px;
     display: grid;
     align-items: center;
     color: white
 }
 
 .hero .container {
-    padding-block: 4.5rem
+    padding-block: clamp(3.5rem, 6vw, 5.5rem)
 }
 
 .hero h1 {
-    max-width: 750px;
+    max-width: 680px;
     color: white;
     margin-bottom: .8rem
 }
 
 .hero p {
-    font-size: 1.17rem;
-    max-width: 640px
+    font-size: 1.1rem;
+    max-width: 560px;
+    color: var(--creme)
+}
+
+.hero .eyebrow {
+    font-size: .78rem;
+    color: #f0d5cc;
+    margin-bottom: 1.5rem
 }
 
 .eyebrow {
@@ -349,9 +361,11 @@ img {
     color: var(--vinho-escuro)
 }
 
-.acoes-cartao .favorito[aria-pressed=true] {
-    background: var(--bege);
-    border-width: 2px
+
+.acoes-cartao .favorito[aria-pressed="true"] {
+    background-color: var(--bege);
+    color: var(--vinho-escuro);
+    border: 2px solid var(--vinho-escuro);
 }
 
 .faixa-info {
@@ -584,9 +598,13 @@ img {
     white-space: nowrap
 }
 
-.aviso {
-    font-size: .9rem;
-    color: #644c53
+.aviso,
+.detalhes-curtos {
+    color: var(--vinho-escuro);
+}
+
+.marca-legenda {
+    color: var(--vinho-escuro);
 }
 
 :focus-visible {
@@ -613,6 +631,12 @@ img {
 }
 
 @media(min-width:900px) {
+    .hero {
+        background-image: linear-gradient(90deg, #4c263580 0%, #4c26356b 50%, #4c263500 85%),
+            url('../imagens/paris-panorama.svg');
+        background-position: center, right center
+    }
+
     .botao-menu {
         display: none
     }
