@@ -1,0 +1,82 @@
+@media(min-width:640px) {
+    .respostas,
+    .fontes-grid,
+    .fotografias-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr))
+    }
+
+    .grid-cartoes {
+        grid-template-columns: repeat(2, minmax(0, 1fr))
+    }
+
+    .filtros {
+        grid-template-columns: 1fr 1fr
+    }
+
+    .faixa-info {
+        grid-template-columns: repeat(2, minmax(0, 1fr))
+    }
+
+    .rodape-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr))
+    }
+}
+
+@media(min-width:900px) {
+    .confirmacao-layout {
+        grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr)
+    }
+
+    .atribuicoes-layout {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.8fr)
+    }
+
+    .hero {
+        background-image: linear-gradient(90deg, #4c2635 0%, #4c2635 48%, #4c263599 70%, #4c26351f 100%),
+            url('../imagens/fotos/paris-sena.webp');
+        background-position: center, right 15%;
+        background-size: cover, auto 130%
+    }
+
+    .botao-menu {
+        display: none
+    }
+
+    .menu {
+        display: flex !important;
+        flex-direction: row !important;
+        justify-content: center;
+        gap: .8rem
+    }
+
+    .menu a {
+        padding: 1rem 1.5rem
+    }
+
+    .grid-cartoes {
+        grid-template-columns: repeat(3, minmax(0, 1fr))
+    }
+
+    .filtros {
+        grid-template-columns: 2fr 1fr
+    }
+
+    .roteiro-layout {
+        grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr)
+    }
+
+    .faixa-info {
+        grid-template-columns: repeat(3, minmax(0, 1fr))
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    html {
+        scroll-behavior: auto
+    }
+
+    * {
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important
+    }
+}
