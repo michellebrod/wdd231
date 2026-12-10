@@ -184,19 +184,39 @@ img {
 }
 
 .hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
     background-color: var(--vinho-escuro);
-    background-image: linear-gradient(90deg, #4c2635ed 0%, #4c2635d9 42%, #4c2635b3 100%),
-        url('../imagens/fotos/paris-sena.webp');
-    background-position: center, 50% center;
-    background-size: cover;
-    background-repeat: no-repeat;
     min-height: 460px;
     display: grid;
     align-items: center;
     color: white
 }
 
+.hero-imagem {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    width: 100%;
+    max-width: none;
+    height: 100%;
+    object-fit: cover;
+    object-position: center
+}
+
+.hero::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(90deg, #4c2635ed 0%, #4c2635d9 42%, #4c2635b3 100%);
+    pointer-events: none
+}
+
 .hero .container {
+    position: relative;
+    z-index: 2;
     padding-block: clamp(3.5rem, 6vw, 5.5rem)
 }
 

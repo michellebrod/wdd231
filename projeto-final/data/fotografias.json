@@ -8,11 +8,11 @@
     "licenca": "CC BY-SA 2.0",
     "urlLicenca": "https://creativecommons.org/licenses/by-sa/2.0",
     "urlDownload": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Seine%2C_Paris%2C_France17.jpg/1920px-Seine%2C_Paris%2C_France17.jpg",
-    "largura": 1920,
-    "altura": 1280,
+    "largura": 1280,
+    "altura": 853,
     "descricaoAlt": "Torre Eiffel e rio Sena ao entardecer em Paris.",
-    "alteracoes": "Redimensionamento e compressao em WebP; enquadramento adaptado pelo layout.",
-    "bytes": 460092
+    "alteracoes": "Redimensionamento e compressão em WebP; enquadramento adaptado pelo layout.",
+    "bytes": 118138
   },
   {
     "id": "torre-eiffel",
@@ -143,11 +143,11 @@
     "licenca": "CC BY 3.0",
     "urlLicenca": "https://creativecommons.org/licenses/by/3.0",
     "urlDownload": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Paris-SainteChapelle-Interieur.jpg/960px-Paris-SainteChapelle-Interieur.jpg",
-    "largura": 800,
-    "altura": 533,
+    "largura": 680,
+    "altura": 453,
     "descricaoAlt": "Vitrais coloridos e altar no interior da Sainte-Chapelle.",
-    "alteracoes": "Redimensionamento e compressao em WebP; enquadramento adaptado pelo layout.",
-    "bytes": 184124
+    "alteracoes": "Redimensionamento e compressão em WebP; enquadramento adaptado pelo layout.",
+    "bytes": 118198
   },
   {
     "id": "palais-garnier",
@@ -223,8 +223,8 @@
     "altura": 600,
     "descricaoAlt": "Canal Saint-Martin entre margens arborizadas, visto de uma ponte.",
     "descricaoOriginal": "Canal Saint-Martin from bridge, Paris",
-    "alteracoes": "Redimensionamento e compressao em WebP; enquadramento adaptado pelo layout.",
-    "bytes": 141274
+    "alteracoes": "Redimensionamento e compressão em WebP; enquadramento adaptado pelo layout.",
+    "bytes": 113622
   },
   {
     "id": "jardim-plantas",
@@ -271,8 +271,8 @@
     "altura": 600,
     "descricaoAlt": "Cúpula de vidro e decoração dourada das Galeries Lafayette, vistas do interior.",
     "descricaoOriginal": "Galeries Lafayette dome, Paris",
-    "alteracoes": "Redimensionamento e compressao em WebP; enquadramento adaptado pelo layout.",
-    "bytes": 147112
+    "alteracoes": "Redimensionamento e compressão em WebP; enquadramento adaptado pelo layout.",
+    "bytes": 114142
   },
   {
     "id": "moulin-rouge",
